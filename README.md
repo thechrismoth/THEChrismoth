@@ -15,6 +15,6 @@
   OS: Arch Linux x86_64
   Languages: ["Python", "Bash", "Rust", "Ansible"]
   Intrests: ["CI/CD Pipelines", "Docker", "Windows/Linux Servers"]    
-  Uptime: 27 Years
+  Uptime: 28 Years
   ```
 </div>
